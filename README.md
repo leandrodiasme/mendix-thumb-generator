@@ -11,7 +11,7 @@ Mendix requires Building Block thumbnails to be exactly 432×192 pixels, which i
 
 ## Live demo
 
-_Add your deployed URL here once live on Hostinger, e.g. `https://yourdomain.com/thumb-generator/`_
+[mendix-thumb-generator.utily.online](https://mendix-thumb-generator.utily.online)
 
 ## Features
 
@@ -52,12 +52,15 @@ No installation required.
    ```
 2. Open `index.html` in your browser (double-click it, or serve it with any static server of your choice).
 
-## Deployment (Hostinger shared hosting)
+## Deployment
 
-Since there is no build step, deployment is a direct file copy:
+This project is deployed on [Vercel](https://vercel.com) as a static site:
 
-1. Upload `index.html`, `css/`, and `js/` to `public_html/` (or a subfolder, e.g. `public_html/thumb-generator/`) via the Hostinger File Manager or an FTP client (FileZilla, etc.).
-2. Visit the corresponding URL. That's it — no server-side configuration needed.
+1. Push the repository to GitHub.
+2. In the Vercel dashboard, import the repository as a new project with **Framework Preset: Other**, no build command, and output directory `./`.
+3. Add the custom domain under **Project Settings → Domains**.
+
+Since there is no build step, the same files also work on any plain static host (Hostinger, Netlify, GitHub Pages, etc.) — just copy `index.html`, `css/`, and `js/` to the web root.
 
 ## Browser support
 
